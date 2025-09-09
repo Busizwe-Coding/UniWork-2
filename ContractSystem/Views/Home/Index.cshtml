@@ -2,8 +2,72 @@
     ViewData["Title"] = "Home Page";
 }
 
+<style>
+    body {
+        background-color: #A2A1B8;
+    }
+
+    .icon-container {
+        display: flex; /*flexbox for horizontal alignment */
+        justify-content: center;
+        margin-top: 100px; /* space below the heading */
+    }
+
+    .icon-block {
+        text-align: center;
+        margin: 0 50px; /* space between the icon blocks */
+    }
+
+    .clickable-icon {
+        width: 250px;
+        height: 250px;
+        border-radius: 12px;
+        transition: transform 0.2s;
+        background-color:white;
+        border: 5px solid #FFFFFF;
+    }
+
+        .clickable-icon:hover {
+            transform: scale(1.1);
+        }
+
+    .contract-system-title {
+        color: #FFFFFF; /* White color */
+        font-weight: bold;
+    }
+
+    .icon-block p {
+        padding: 5px;
+        background-color:black;
+        color:white;
+        margin-top: 15px; /* space between the icon and the label */
+    }
+
+</style>
+
 <div class="text-center">
-    <h2 class="display-4">Contract System</h2>
+    <h2 class="display-4 contract-system-title">ROSECOLLEGUES Contract System</h2>
     <h3>Welcome Back User!</h3>
+    <!--Clickable icons-->
+    <div class="icon-container">
+        <div class="icon-block">
+            <a href="https://localhost:7054/Home/Lecturer_Dashboard">
+                <img src="~/images/user.png" alt="Lecturer Icon" class="clickable-icon" />
+            </a>
+            <p>Lecturers</p>
+        </div>
+        <div class="icon-block">
+            <a href="https://localhost:7054/Home/Manager_Dashboard">
+                <img src="~/images/tie.png" alt="Manager Icon" class="clickable-icon" />
+            </a>
+            <p>Managers</p>
+        </div>
+        <div class="icon-block">
+            <a href="https://localhost:7054/Home/Claim_Tracking">
+                <img src="~/images/paper.png" alt="Claims Icon" class="clickable-icon" />
+            </a>
+            <p>Claims</p>
+        </div>
+    </div>
 
 </div>

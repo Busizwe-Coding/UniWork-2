@@ -2,7 +2,76 @@
     ViewData["Title"] = "Submitted Claims";
 }
 <h1>@ViewData["Title"]</h1>
+<style>
+    body {
+        background-color: #A2A1B8;
+    }
+
+    .card-container {
+        background-color: #222E3A;
+        padding: 40px;
+        border-radius: 12px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .btn-choice {
+        background-color: #435564;
+        border: none;
+        color: white;
+        text-align: left;
+        padding: 15px 25px;
+        border-radius: 8px;
+        width: 100%;
+        margin-bottom: 10px;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-choice:hover {
+            background-color: #556677;
+        }
+
+    .btn-footer {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .btn-reject {
+        background-color: #DC3545; /* Red for Reject */
+        color: white;
+    }
+
+    .btn-approve {
+        background-color: royalblue; /* Green for Approve */
+        color: white;
+    }
+
+    .buttons-container {
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+</style>
 
 <div>
     <p>Here are some claims for you today.</p>
+
+    <div class="mb-4">
+        <h5>Submitted claims:</h5>
+        <a href="#" class="btn btn-choice">Link 1</a>
+        <a href="#" class="btn btn-choice">Link 2</a>
+        <a href="#" class="btn btn-choice">Link 3</a>
+    </div>
+
+    <div class="buttons-container">
+        <a href="#" class="btn btn-footer btn-reject">Reject</a>
+        <a href="#" class="btn btn-footer btn-approve">Approve</a>
+    </div>
+
 </div>

@@ -1,8 +1,45 @@
 ﻿@{
     ViewData["Title"] = "Claim Tracking";
 }
-<h1>@ViewData["Title"]</h1>
+<h1 class="heading-title">@ViewData["Title"]</h1>
+<style>
+    body {
+        background-color:black;
+    }
+
+    .btn-grey {
+        background-color: #A7A2B2;
+        border: none;
+        color: white;
+        text-align: left;
+        padding: 15px 25px;
+        border-radius: 8px; /* Rounded corners */
+        width: 100%; /* buttons full width */
+        margin-top: 30px;
+        margin-bottom: 25px; /* space between buttons */
+    }
+
+        .btn-grey:hover {
+            background-color: white;
+        }
+
+    .btn-primary {
+        background-color: black;
+    }
+    .heading-title{
+        color: white;
+    }
+
+</style>
 
 <div class="text-center">
-    <h3>Claim Status</h3>
+    <h3 class="heading-title">Claim Status</h3>
+
+    <div class="d-flex flex-column align-items-center">
+        <a asp-controller="Home" asp-action="Link1" class="btn btn-grey">Claim 1 (APPROVED)</a>
+        <a asp-controller="Home" asp-action="Link2" class="btn btn-grey">Claim 2 (PENDING)</a>
+        <a asp-controller="Home" asp-action="Link3" class="btn btn-grey">Claim 3 (PENDING)</a>
+        <a asp-controller="Home" asp-action="Link4" class="btn btn-grey">Claim 4 (APPROVED)</a>
+    </div>
+
 </div>

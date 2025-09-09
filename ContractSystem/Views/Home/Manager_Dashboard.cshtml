@@ -2,8 +2,41 @@
     ViewData["Title"] = "Manager Dashboard";
 }
 <h1>@ViewData["Title"]</h1>
+<style>
+    body {
+        background-color: #A2A1B8;
+    }
+
+    .btn-grey {
+        background-color: #435564;
+        border: none;
+        color: white;
+        text-align: left;
+        padding: 15px 25px;
+        border-radius: 8px; /* Rounded corners */
+        width: 100%; /* buttons full width */
+        margin-top: 50px;
+        margin-bottom: 25px; /* space between buttons */
+    }
+
+        .btn-grey:hover {
+            background-color: #556677;
+        }
+
+    .btn-primary {
+        background-color: black;
+    }
+
+</style>
 
 <div class="text-center">
     <h3>Greetings Manager!</h3>
+
+    <div class="d-flex flex-column align-items-center">
+        <a asp-controller="Home" asp-action="Link1" class="btn btn-grey">Claim approved</a>
+        <a asp-controller="Home" asp-action="Link2" class="btn btn-grey">Claim approved</a>
+        <a asp-controller="Home" asp-action="Link3" class="btn btn-grey">Claim rejected</a>
+    </div>
+
     <a asp-controller="Home" asp-action="ManageClaim" class="btn btn-primary">Manage Claims</a>
 </div>

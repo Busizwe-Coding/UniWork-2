@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "PYrmn2LQrYDAzLYH/q5B0a5lHrkxBT4tCE3BIPcsq2g=",
+  "Hash": "LTcLsiFnjy2+yy/vKalWaapR25zlHi8wiJm9xY26MUc=",
   "Source": "ContractSystem",
   "BasePath": "_content/ContractSystem",
   "Mode": "Default",
@@ -99,6 +99,90 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\paper.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "images/paper#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ou6tq4dkrh",
+      "Integrity": "8IHJjuAqhAQyni+tgSyEjWaqHbrTT8FHKvOvpkAG7Gw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\paper.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tie.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "images/tie#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "accc1stsm3",
+      "Integrity": "eiqy7q+EGohr0H0gEtp7mALt0SXthmHrKDGgM4qN3hQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\tie.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "images/user#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "li65laxhs3",
+      "Integrity": "w2LsGsV93iTnv/TnFFv9g9P9DqRhsMzeMnIspZ9gkM4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\user.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user2.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "images/user2#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gjdrghy3rk",
+      "Integrity": "tK4HN8o4S+r9/En1vbubftsjJOyHMvH8sY/1QgIbX3w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\user2.png"
     },
     {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\js\\site.js",
@@ -1645,6 +1729,334 @@
         {
           "Name": "integrity",
           "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "images/paper.ou6tq4dkrh.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\paper.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6436"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8IHJjuAqhAQyni+tgSyEjWaqHbrTT8FHKvOvpkAG7Gw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 02:29:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ou6tq4dkrh"
+        },
+        {
+          "Name": "label",
+          "Value": "images/paper.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8IHJjuAqhAQyni+tgSyEjWaqHbrTT8FHKvOvpkAG7Gw="
+        }
+      ]
+    },
+    {
+      "Route": "images/paper.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\paper.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6436"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8IHJjuAqhAQyni+tgSyEjWaqHbrTT8FHKvOvpkAG7Gw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 02:29:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8IHJjuAqhAQyni+tgSyEjWaqHbrTT8FHKvOvpkAG7Gw="
+        }
+      ]
+    },
+    {
+      "Route": "images/tie.accc1stsm3.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tie.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7891"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eiqy7q+EGohr0H0gEtp7mALt0SXthmHrKDGgM4qN3hQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 02:31:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "accc1stsm3"
+        },
+        {
+          "Name": "label",
+          "Value": "images/tie.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eiqy7q+EGohr0H0gEtp7mALt0SXthmHrKDGgM4qN3hQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/tie.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tie.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7891"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eiqy7q+EGohr0H0gEtp7mALt0SXthmHrKDGgM4qN3hQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 02:31:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eiqy7q+EGohr0H0gEtp7mALt0SXthmHrKDGgM4qN3hQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/user.li65laxhs3.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"w2LsGsV93iTnv/TnFFv9g9P9DqRhsMzeMnIspZ9gkM4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 01:37:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "li65laxhs3"
+        },
+        {
+          "Name": "label",
+          "Value": "images/user.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-w2LsGsV93iTnv/TnFFv9g9P9DqRhsMzeMnIspZ9gkM4="
+        }
+      ]
+    },
+    {
+      "Route": "images/user.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"w2LsGsV93iTnv/TnFFv9g9P9DqRhsMzeMnIspZ9gkM4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 01:37:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-w2LsGsV93iTnv/TnFFv9g9P9DqRhsMzeMnIspZ9gkM4="
+        }
+      ]
+    },
+    {
+      "Route": "images/user2.gjdrghy3rk.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user2.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13176"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tK4HN8o4S+r9/En1vbubftsjJOyHMvH8sY/1QgIbX3w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 01:40:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gjdrghy3rk"
+        },
+        {
+          "Name": "label",
+          "Value": "images/user2.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tK4HN8o4S+r9/En1vbubftsjJOyHMvH8sY/1QgIbX3w="
+        }
+      ]
+    },
+    {
+      "Route": "images/user2.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user2.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13176"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tK4HN8o4S+r9/En1vbubftsjJOyHMvH8sY/1QgIbX3w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 09 Sep 2025 01:40:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tK4HN8o4S+r9/En1vbubftsjJOyHMvH8sY/1QgIbX3w="
         }
       ]
     },

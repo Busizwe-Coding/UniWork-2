@@ -13,6 +13,22 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\paper.png",
+      "PackagePath": "staticwebassets\\images\\paper.png"
+    },
+    {
+      "Id": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tie.png",
+      "PackagePath": "staticwebassets\\images\\tie.png"
+    },
+    {
+      "Id": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user.png",
+      "PackagePath": "staticwebassets\\images\\user.png"
+    },
+    {
+      "Id": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\user2.png",
+      "PackagePath": "staticwebassets\\images\\user2.png"
+    },
+    {
       "Id": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },

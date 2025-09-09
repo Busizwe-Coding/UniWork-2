@@ -1,10 +1,42 @@
 ﻿@{
     ViewData["Title"] = "Lecturer Dashboard";
 }
+<style>
+    body {
+        background-color: #A2A1B8;
+    }
+
+    .btn-grey {
+        background-color: #435564;
+        border: none;
+        color: white;
+        text-align: left;
+        padding: 15px 25px;
+        border-radius: 8px; /* Rounded corners */
+        width: 100%; /* buttons full width */
+        margin-top: 50px;
+        margin-bottom: 25px; /* space between buttons */
+    }
+        .btn-grey:hover {
+            background-color: #556677;
+        }
+    .btn-primary{
+        background-color:black;
+    }
+
+</style>
  
 <h1>@ViewData["Title"]</h1>
 
 <div class="text-center">
     <h3>Greetings Lecturer!</h3>
+    <h5>Here are your claims.</h5>
+
+    <div class="d-flex flex-column align-items-center">
+        <a asp-controller="Home" asp-action="Link1" class="btn btn-grey">Claim 1</a>
+        <a asp-controller="Home" asp-action="Link2" class="btn btn-grey">Claim 2</a>
+        <a asp-controller="Home" asp-action="Link3" class="btn btn-grey">Claim 3</a>
+    </div>
+    
     <a asp-controller="Home" asp-action="NewClaim" class="btn btn-primary">Add Claim</a>
 </div>
