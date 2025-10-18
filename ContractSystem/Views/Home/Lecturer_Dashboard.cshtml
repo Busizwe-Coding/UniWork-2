@@ -1,6 +1,8 @@
 ﻿@{
     ViewData["Title"] = "Lecturer Dashboard";
 }
+@model List<Claims>
+
 <style>
     body {
         background-color: #A2A1B8;
@@ -31,12 +33,43 @@
 <div class="text-center">
     <h3>Greetings Lecturer!</h3>
     <h5>Here are your claims.</h5>
+    <br />
 
-    <div class="d-flex flex-column align-items-center">
-        <a asp-controller="Home" asp-action="Link1" class="btn btn-grey">Claim 1</a>
-        <a asp-controller="Home" asp-action="Link2" class="btn btn-grey">Claim 2</a>
-        <a asp-controller="Home" asp-action="Link3" class="btn btn-grey">Claim 3</a>
-    </div>
-    
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Surname</th>
+                <th>Hourly Rate</th>
+                <th>Hours Worked</th>
+                <th>Claim Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var claim in Model)
+            {
+                <tr>
+                    <td>@claim.LecturerID</td>
+                    <td>@claim.Name</td>
+                    <td>@claim.Surname</td>
+                    <td>@claim.HourlyRate.ToString("C")</td>
+                    <td>@claim.HoursWorked</td>
+                    <td>@claim.ClaimName</td>
+                    <td>
+                        <a asp-action="deleteClaim" asp-route-id="@claim.LecturerID">Delete</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="6">
+                        <hr style="border-top: 2px solid #ccc; margin: 0;" />
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <br />
     <a asp-controller="Home" asp-action="NewClaim" class="btn btn-primary">Add Claim</a>
 </div>

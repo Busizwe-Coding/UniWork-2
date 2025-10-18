@@ -1,3 +1,6 @@
+using ContractSystem.Models;
+using Microsoft.EntityFrameworkCore;
+
 namespace ContractSystem
 {
     public class Program
@@ -8,6 +11,9 @@ namespace ContractSystem
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddDbContext<ClaimsDBContext>(options =>
+            options.UseInMemoryDatabase("ClaimsDB")
+            );
 
             var app = builder.Build();
 

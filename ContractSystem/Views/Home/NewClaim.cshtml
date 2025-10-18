@@ -14,17 +14,23 @@
 
 </div>
 <form asp-action="NewClaimForm" asp-controller="Home">
-    <label>LecId</label>
-    <input class="form-control" type="number" placeholder="0" asp-for="LecId"/>
+    <label>LecturerID</label>
+    <input class="form-control" type="number" placeholder="0" asp-for="LecturerID" />
 
     <label class="mt-4">Name</label>
-    <input class="form-control" type="text" placeholder="Add name and surname" asp-for="Name" />
+    <input class="form-control" type="text" placeholder="Add name" asp-for="Name" />
 
-    <label class="mt-4">Claim</label>
-    <input class="form-control" type="text" placeholder="Claim name" asp-for="Claim" />
+    <label class="mt-4">Surname</label>
+    <input class="form-control" type="text" placeholder="Add surname" asp-for="Surname" />
 
-    <label class="mt-4">Amount</label>
-    <input class="form-control" type="number" placeholder="0" asp-for="Amount" />
+    <label class="mt-4">HourlyRate</label>
+    <input class="form-control" type="number" placeholder="0" asp-for="HourlyRate" step="0.01"/>
+
+    <label class="mt-4">HoursWorked</label>
+    <input class="form-control" type="number" placeholder="0" asp-for="HoursWorked" />
+
+    <label class="mt-4">ClaimName</label>
+    <input class="form-control" type="text" placeholder="Claim" asp-for="ClaimName" />
 
     <button class="btn btn-primary mt-4" type="submit">Submit</button>
 </form>

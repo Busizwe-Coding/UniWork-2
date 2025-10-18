@@ -9,9 +9,12 @@ namespace ContractSystem.Controllers
     {
         private readonly ILogger<HomeController> _logger;
 
-        public HomeController(ILogger<HomeController> logger)
+        private readonly ClaimsDBContext _dbContext;
+
+        public HomeController(ILogger<HomeController> logger, ClaimsDBContext dbContext)
         {
             _logger = logger;
+            _dbContext = dbContext;
         }
 
         public IActionResult Index()
@@ -21,7 +24,8 @@ namespace ContractSystem.Controllers
 
         public IActionResult Lecturer_Dashboard()
         {
-            return View();
+            var allClaims = _dbContext.Claims.ToList();
+            return View(allClaims);
         }
 
         public IActionResult Manager_Dashboard()
@@ -33,9 +37,21 @@ namespace ContractSystem.Controllers
         {
             return View();
         }
+        public IActionResult deleteClaim(int ID)
+        {
+            var claimInDB = _dbContext.Claims.SingleOrDefault(claim=>claim.LecturerID == ID);
+            _dbContext.Claims.Remove(claimInDB);
+            _dbContext.SaveChanges();
+
+            return RedirectToAction("Lecturer_Dashboard");
+        }
         public IActionResult NewClaimForm(Claims model)
         {
-            return RedirectToAction("Lecturer_Dashboard");
+            //Create a record
+                _dbContext.Claims.Add(model);
+                _dbContext.SaveChanges();
+
+            return RedirectToAction("Lecturer_Dashboard");  
         }
 
         public IActionResult ManageClaim()
