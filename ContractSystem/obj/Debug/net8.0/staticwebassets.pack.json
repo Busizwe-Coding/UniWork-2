@@ -261,6 +261,10 @@
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
+      "Id": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png",
+      "PackagePath": "staticwebassets\\uploads\\1_Screenshot 2025-10-17 231840.png"
+    },
+    {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ContractSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
       "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
     },

@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace ContractSystem.Models
 {
@@ -26,6 +27,13 @@ namespace ContractSystem.Models
         [Required]
         [StringLength(100)]
         public string ClaimName { get; set; }
+
+        //upload files
+        [NotMapped]
+        public IFormFile? ClaimFile { get; set; }
+
+        [StringLength(255)]
+        public string? AttachFile { get; set; }
 
     }
 }

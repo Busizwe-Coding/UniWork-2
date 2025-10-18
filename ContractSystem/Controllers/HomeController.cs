@@ -47,8 +47,25 @@ namespace ContractSystem.Controllers
         }
         public IActionResult NewClaimForm(Claims model)
         {
+            // Add files to DB
+            if (model.ClaimFile != null && model.ClaimFile.Length > 0)
+            {
+                var uploadsFolder = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "uploads");
+                if (!Directory.Exists(uploadsFolder))
+                    Directory.CreateDirectory(uploadsFolder);
+
+                var uniqueFileName = $"{model.LecturerID}_{Path.GetFileName(model.ClaimFile.FileName)}";
+                var filePath = Path.Combine(uploadsFolder, uniqueFileName);
+
+                using (var stream = new FileStream(filePath, FileMode.Create))
+                {
+                    model.ClaimFile.CopyTo(stream);
+                }
+                 
+                model.AttachFile = $"uploads/{uniqueFileName}";
+            }
             //Create a record
-                _dbContext.Claims.Add(model);
+            _dbContext.Claims.Add(model);
                 _dbContext.SaveChanges();
 
             return RedirectToAction("Lecturer_Dashboard");  

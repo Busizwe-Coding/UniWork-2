@@ -14,16 +14,28 @@
         color: white;
         text-align: left;
         padding: 15px 25px;
-        border-radius: 8px; /* Rounded corners */
-        width: 100%; /* buttons full width */
+        border-radius: 8px;
+        width: 100%;
         margin-top: 50px;
-        margin-bottom: 25px; /* space between buttons */
+        margin-bottom: 25px;
     }
         .btn-grey:hover {
             background-color: #556677;
         }
     .btn-primary{
         background-color:black;
+    }
+
+    .table td, .table th {
+        vertical-align: middle;
+        word-wrap: break-word;
+    }
+
+    .file-column {
+        max-width: 150px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
     }
 
 </style>
@@ -35,7 +47,7 @@
     <h5>Here are your claims.</h5>
     <br />
 
-    <table class="table">
+    <table class="table table-bordered table-striped">
         <thead>
             <tr>
                 <th>ID</th>
@@ -44,6 +56,7 @@
                 <th>Hourly Rate</th>
                 <th>Hours Worked</th>
                 <th>Claim Name</th>
+                <th>Files</th>
                 <th>Actions</th>
             </tr>
         </thead>
@@ -57,15 +70,22 @@
                     <td>@claim.HourlyRate.ToString("C")</td>
                     <td>@claim.HoursWorked</td>
                     <td>@claim.ClaimName</td>
+                     
+                    <td class="file-column">
+                        @if (!string.IsNullOrEmpty(claim.AttachFile))
+                        {
+                            var fileName = System.IO.Path.GetFileName(claim.AttachFile);
+                            <a href="~/@claim.AttachFile" target="_blank">@fileName</a>
+                        }
+                        else
+                        {
+                            <span class="text-muted">No file uploaded</span>
+                        }
+                    </td>
                     <td>
                         <a asp-action="deleteClaim" asp-route-id="@claim.LecturerID">Delete</a>
                     </td>
-                </tr>
-                <tr>
-                    <td colspan="6">
-                        <hr style="border-top: 2px solid #ccc; margin: 0;" />
-                    </td>
-                </tr>
+                </tr> 
             }
         </tbody>
     </table>
