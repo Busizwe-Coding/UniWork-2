@@ -6,34 +6,53 @@ namespace ContractSystem.Models
     public class Claims
     {
         [Key]
-        [Required]
+        [Required(ErrorMessage = "Lecturer ID is required")]
         public int LecturerID { get; set; }  // Not auto-incremented
 
-        [Required]
+        [Required(ErrorMessage = "Name is required")]
         [StringLength(50)]
         public string Name { get; set; }
 
-        [Required]
+        [Required(ErrorMessage = "Surname is required")]
         [StringLength(50)]
         public string Surname { get; set; }
 
-        [Required]
+        [Required(ErrorMessage = "Hourly rate is required")]
         [DataType(DataType.Currency)]
         public decimal HourlyRate { get; set; }
 
-        [Required]
+        [Required(ErrorMessage = "Hours worked is required")]
         public decimal HoursWorked { get; set; }
 
-        [Required]
+        [Required(ErrorMessage = "Claim name is required")]
         [StringLength(100)]
         public string ClaimName { get; set; }
 
         //upload files
         [NotMapped]
+        [MaxFileSize(10 * 1024 * 1024)]
         public IFormFile? ClaimFile { get; set; }
 
         [StringLength(255)]
         public string? AttachFile { get; set; }
 
+    }
+    public class MaxFileSizeAttribute : ValidationAttribute
+    {
+        private readonly int _maxFileSize;
+        public MaxFileSizeAttribute(int maxFileSize)
+        {
+            _maxFileSize = maxFileSize;
+        }
+
+        protected override ValidationResult? IsValid(object? value, ValidationContext validationContext)
+        {
+            var file = value as IFormFile;
+            if (file != null && file.Length > _maxFileSize)
+            {
+                return new ValidationResult($"File size cannot exceed {_maxFileSize / (1024 * 1024)} MB.");
+            }
+            return ValidationResult.Success;
+        }
     }
 }

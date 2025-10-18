@@ -35,7 +35,28 @@
     <input class="form-control" type="text" placeholder="Claim" asp-for="ClaimName" />
 
     <label class="mt-4">AttachFile</label>
-    <input class="form-control" type="file" asp-for="ClaimFile" accept=".pdf,.doc,.docx,.jpg,.png" />
+    <input class="form-control" type="file" asp-for="ClaimFile" accept=".pdf,.doc,.docx,.jpg,.png,.xlsx" />
 
     <button class="btn btn-primary mt-4" type="submit">Submit</button>
 </form>
+
+@section Scripts {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+    <script>
+        // ✅ Client-side file size validation (10 MB)
+        document.getElementById("claimForm").addEventListener("submit", function (e) {
+            const fileInput = document.getElementById("fileInput");
+            if (fileInput.files.length > 0) {
+                const file = fileInput.files[0];
+                const maxSize = 10 * 1024 * 1024; // 10 MB
+                if (file.size > maxSize) {
+                    e.preventDefault();
+                    alert("File size exceeds 10 MB. Please upload a smaller file.");
+                }
+            }
+        });
+    </script>
+    }
