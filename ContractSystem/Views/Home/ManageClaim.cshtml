@@ -1,6 +1,10 @@
-﻿@{
+﻿@using System.Linq
+@model ContractSystem.Models.Claims
+
+@{
     ViewData["Title"] = "Submitted Claims";
 }
+ 
 <h1>@ViewData["Title"]</h1>
 <style>
     body {
@@ -9,10 +13,12 @@
 
     .card-container {
         background-color: #222E3A;
+        color: white;
         padding: 40px;
         border-radius: 12px;
         max-width: 600px;
-        margin: 0 auto;
+        margin: 50px auto;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     }
 
     .btn-choice {
@@ -38,16 +44,30 @@
         border-radius: 8px;
         font-weight: bold;
         cursor: pointer;
+        text-align: center;
+        text-decoration: none;
+        color: white;
     }
 
     .btn-reject {
-        background-color: #DC3545; /* Red for Reject */
-        color: white;
+        background-color: #DC3545;
     }
 
     .btn-approve {
-        background-color: royalblue; /* Green for Approve */
-        color: white;
+        background-color: royalblue;
+    }
+
+    .btn-reject:hover {
+        background-color: #b02a37;
+    }
+
+    .btn-approve:hover {
+        background-color: #2c64c8;
+    }
+
+    a.file-link {
+        color: #4DA3FF;
+        text-decoration: underline;
     }
 
     .buttons-container {
@@ -57,21 +77,53 @@
         margin-top: 30px;
     }
 
+    h1, h3 {
+        text-align: center;
+    }
+
+    .detail-row {
+        margin-bottom: 15px;
+        padding: 10px;
+        background-color: #2E3B49;
+        border-radius: 6px;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #A0AEC0;
+        width: 150px;
+        display: inline-block;
+    }
+
+    .value {
+        color: #fff;
+    }
+
+
+
 </style>
 
-<div>
-    <p>Here are some claims for you today.</p>
+<div class="card-container">
+    <h3>Claim Details</h3>
+    <p><strong>ID:</strong> @Model.LecturerID</p>
+    <p><strong>Name:</strong> @Model.Name @Model.Surname</p>
+    <p><strong>Claim:</strong> @Model.ClaimName</p>
+    <p><strong>Hours Worked:</strong> @Model.HoursWorked</p>
+    <p><strong>Hourly Rate:</strong> @Model.HourlyRate.ToString("C")</p>
+    <p><strong>Status:</strong> @Model.Status</p>
 
-    <div class="mb-4">
-        <h5>Submitted claims:</h5>
-        <a href="#" class="btn btn-choice">Link 1</a>
-        <a href="#" class="btn btn-choice">Link 2</a>
-        <a href="#" class="btn btn-choice">Link 3</a>
+    @if (!string.IsNullOrEmpty(Model.AttachFile))
+    {
+        <p><strong>File:</strong> <a href="~/@Model.AttachFile" target="_blank">View File</a></p>
+    }
+
+    <div class="buttons-container" style="display:flex;justify-content:space-between;margin-top:20px;">
+        <form asp-action="ApproveClaim" asp-route-id="@Model.LecturerID" method="post">
+            <button type="submit" class="btn-footer btn-approve">Approve</button>
+        </form>
+
+        <form asp-action="RejectClaim" asp-route-id="@Model.LecturerID" method="post">
+            <button type="submit" class="btn-footer btn-reject">Reject</button>
+        </form>
     </div>
-
-    <div class="buttons-container">
-        <a href="#" class="btn btn-footer btn-reject">Reject</a>
-        <a href="#" class="btn btn-footer btn-approve">Approve</a>
-    </div>
-
 </div>

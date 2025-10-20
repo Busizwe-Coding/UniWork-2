@@ -1,6 +1,10 @@
-﻿@{
+﻿@using System.Linq
+@model List<ContractSystem.Models.Claims>
+
+@{
     ViewData["Title"] = "Manager Dashboard";
 }
+
 <h1>@ViewData["Title"]</h1>
 <style>
     body {
@@ -19,9 +23,9 @@
         margin-bottom: 25px; /* space between buttons */
     }
 
-        .btn-grey:hover {
-            background-color: #556677;
-        }
+    .btn-grey:hover {
+        background-color: #556677;
+    }
 
     .btn-primary {
         background-color: black;
@@ -31,12 +35,24 @@
 
 <div class="text-center">
     <h3>Greetings Manager!</h3>
+    <h5>Submitted claims:</h5>
 
-    <div class="d-flex flex-column align-items-center">
-        <a asp-controller="Home" asp-action="Link1" class="btn btn-grey">Claim approved</a>
-        <a asp-controller="Home" asp-action="Link2" class="btn btn-grey">Claim approved</a>
-        <a asp-controller="Home" asp-action="Link3" class="btn btn-grey">Claim rejected</a>
-    </div>
-
-    <a asp-controller="Home" asp-action="ManageClaim" class="btn btn-primary">Manage Claims</a>
+    @if (Model != null && Model.Any())
+    {
+        @for (int i = 0; i < Model.Count; i++)
+        {
+            var claim = Model[i];
+            <a asp-controller="Home"
+               asp-action="ManageClaim"
+               asp-route-id="@claim.LecturerID"
+               class="btn btn-grey">
+                Claim @(i + 1) — @claim.ClaimName (@claim.Status)
+            </a>
+        }
+    }
+    else
+    {
+        <p>No claims submitted yet.</p>
+    }
+    
 </div>

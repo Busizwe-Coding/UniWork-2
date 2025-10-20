@@ -30,9 +30,10 @@ namespace ContractSystem.Controllers
 
         public IActionResult Manager_Dashboard()
         {
-            return View();
+            var claims = _dbContext.Claims.ToList();
+            return View(claims);
         }
-
+ 
         public IActionResult NewClaim(Claims model)
         {
             return View();
@@ -66,20 +67,50 @@ namespace ContractSystem.Controllers
             }
             //Create a record
             _dbContext.Claims.Add(model);
-                _dbContext.SaveChanges();
+            _dbContext.SaveChanges();
 
             return RedirectToAction("Lecturer_Dashboard");  
         }
 
-        public IActionResult ManageClaim()
+        public IActionResult ManageClaim(int id)
         {
-            return View();
+            var claim = _dbContext.Claims.FirstOrDefault(c => c.LecturerID == id);
+            if (claim == null)
+                return NotFound();
+
+            return View(claim);
         }
 
-        public IActionResult Claim_Tracking()
+        public IActionResult ApproveClaim(int id)
         {
-            return View();
+            var claim = _dbContext.Claims.FirstOrDefault(c => c.LecturerID == id);
+            if (claim == null)
+                return NotFound();
+
+            claim.Status = "Approved";
+            _dbContext.SaveChanges();
+
+            return RedirectToAction("Manager_Dashboard");
         }
+
+        public IActionResult RejectClaim(int id)
+        {
+            var claim = _dbContext.Claims.FirstOrDefault(c => c.LecturerID == id);
+            if (claim == null)
+                return NotFound();
+
+            claim.Status = "Rejected";
+            _dbContext.SaveChanges();
+
+            return RedirectToAction("Manager_Dashboard");
+        }
+
+        public IActionResult Claim_Tracking(int id)
+        {
+            var claims = _dbContext.Claims.ToList();
+            return View(claims);
+        }
+
         public IActionResult Privacy()
         {
             return View();

@@ -36,6 +36,9 @@ namespace ContractSystem.Models
         [StringLength(255)]
         public string? AttachFile { get; set; }
 
+        [StringLength(20)]
+        public string Status { get; set; } = "Pending";
+
     }
     public class MaxFileSizeAttribute : ValidationAttribute
     {

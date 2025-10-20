@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "JxSdq5TDLWFzJu/Cb48CF0QPxVEgfd5vdZCiGwZAiGo=",
+  "Hash": "by6RCkiAUzEK3Aq4gkNuFXA+oDPjwR2EdnIX/SKWv18=",
   "Source": "ContractSystem",
   "BasePath": "_content/ContractSystem",
   "Mode": "Default",
@@ -1403,6 +1403,27 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
     },
     {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\0_Screenshot 2025-10-17 231840.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/0_Screenshot 2025-10-17 231840#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3kn5mjbmjh",
+      "Integrity": "fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\0_Screenshot 2025-10-17 231840.png"
+    },
+    {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png",
       "SourceId": "ContractSystem",
       "SourceType": "Discovered",
@@ -1422,6 +1443,69 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/2_Screenshot 2025-10-17 231840#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3kn5mjbmjh",
+      "Integrity": "fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_misc (5).png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/3_misc (5)#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4db5kv73nz",
+      "Integrity": "yGh1KpFgWy81obaXC3QmLgzosvA0TJpiR143OCDd3Xs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\3_misc (5).png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_Screenshot 2025-10-17 231840.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/3_Screenshot 2025-10-17 231840#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3kn5mjbmjh",
+      "Integrity": "fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\3_Screenshot 2025-10-17 231840.png"
     }
   ],
   "Endpoints": [
@@ -6838,6 +6922,88 @@
       ]
     },
     {
+      "Route": "uploads/0_Screenshot 2025-10-17 231840.3kn5mjbmjh.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\0_Screenshot 2025-10-17 231840.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "61563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 00:14:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3kn5mjbmjh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/0_Screenshot 2025-10-17 231840.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/0_Screenshot 2025-10-17 231840.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\0_Screenshot 2025-10-17 231840.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "61563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 00:14:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
       "Route": "uploads/1_Screenshot 2025-10-17 231840.3kn5mjbmjh.png",
       "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png",
       "Selectors": [],
@@ -6860,7 +7026,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sat, 18 Oct 2025 22:52:22 GMT"
+          "Value": "Mon, 20 Oct 2025 00:22:48 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -6905,7 +7071,253 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sat, 18 Oct 2025 22:52:22 GMT"
+          "Value": "Mon, 20 Oct 2025 00:22:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_Screenshot 2025-10-17 231840.3kn5mjbmjh.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "61563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 00:16:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3kn5mjbmjh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2_Screenshot 2025-10-17 231840.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_Screenshot 2025-10-17 231840.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "61563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 00:16:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3_misc (5).4db5kv73nz.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_misc (5).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "48405"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yGh1KpFgWy81obaXC3QmLgzosvA0TJpiR143OCDd3Xs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Oct 2025 23:36:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4db5kv73nz"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/3_misc (5).png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yGh1KpFgWy81obaXC3QmLgzosvA0TJpiR143OCDd3Xs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3_misc (5).png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_misc (5).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "48405"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yGh1KpFgWy81obaXC3QmLgzosvA0TJpiR143OCDd3Xs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 19 Oct 2025 23:36:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yGh1KpFgWy81obaXC3QmLgzosvA0TJpiR143OCDd3Xs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3_Screenshot 2025-10-17 231840.3kn5mjbmjh.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_Screenshot 2025-10-17 231840.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "61563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 00:17:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3kn5mjbmjh"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/3_Screenshot 2025-10-17 231840.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3_Screenshot 2025-10-17 231840.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_Screenshot 2025-10-17 231840.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "61563"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Oct 2025 00:17:11 GMT"
         },
         {
           "Name": "Cache-Control",

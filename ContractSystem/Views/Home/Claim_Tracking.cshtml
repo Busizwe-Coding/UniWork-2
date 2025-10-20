@@ -1,10 +1,19 @@
-﻿@{
+﻿@using System.Linq
+@model List<ContractSystem.Models.Claims>
+
+@{
     ViewData["Title"] = "Claim Tracking";
 }
+
 <h1 class="heading-title">@ViewData["Title"]</h1>
 <style>
     body {
         background-color:black;
+        
+    }
+     
+    .heading-title {
+        color: white;
     }
 
     .btn-grey {
@@ -13,7 +22,7 @@
         color: white;
         text-align: left;
         padding: 15px 25px;
-        border-radius: 8px; /* Rounded corners */
+        border-radius: 8px;
         width: 100%; /* buttons full width */
         margin-top: 30px;
         margin-bottom: 25px; /* space between buttons */
@@ -21,25 +30,74 @@
 
         .btn-grey:hover {
             background-color: white;
+            color: black;
         }
 
-    .btn-primary {
-        background-color: black;
+    .status {
+        font-weight: bold;
+        text-transform: uppercase;
     }
-    .heading-title{
-        color: white;
+
+        .status.Pending {
+            color: orange;
+        }
+
+        .status.Approved {
+            color: lightgreen;
+        }
+
+        .status.Rejected {
+            color: #ff4d4d;
+        }
+
+    .btn-grey:hover {
+        background-color: white;
+        color: black;
     }
+
+    .status {
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+        .status.Pending {
+            color: orange;
+        }
+
+        .status.Approved {
+            color: lightgreen;
+        }
+
+        .status.Rejected {
+            color: #ff4d4d;
+        }
+        h4 {
+            color: white;
+        }
 
 </style>
 
 <div class="text-center">
     <h3 class="heading-title">Claim Status</h3>
+</div>
 
-    <div class="d-flex flex-column align-items-center">
-        <a asp-controller="Home" asp-action="Link1" class="btn btn-grey">Claim 1 (APPROVED)</a>
-        <a asp-controller="Home" asp-action="Link2" class="btn btn-grey">Claim 2 (PENDING)</a>
-        <a asp-controller="Home" asp-action="Link3" class="btn btn-grey">Claim 3 (PENDING)</a>
-        <a asp-controller="Home" asp-action="Link4" class="btn btn-grey">Claim 4 (APPROVED)</a>
-    </div>
-
+<div class="container">
+    @if (Model != null && Model.Any())
+    {
+        int count = 1;
+        foreach (var claim in Model)
+        {
+            <div class="claim-card">
+                <h4>Claim @count</h4>
+                <p style="color:white;"><strong>Lecturer:</strong> @claim.Name @claim.Surname</p>
+                <p style="color:white;"><strong>Claim Name:</strong> @claim.ClaimName</p>
+                <p style="color:white;"><strong>Status:</strong> <span class="status @claim.Status">@claim.Status</span></p>
+            </div>
+            count++;
+        }
+    }
+    else
+    {
+        <p style="color:white;">No claims submitted yet.</p>
+    }
 </div>

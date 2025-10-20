@@ -62,4 +62,8 @@ wwwroot\lib\jquery-validation\LICENSE.md
 wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
 wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
 wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\uploads\0_Screenshot 2025-10-17 231840.png
 wwwroot\uploads\1_Screenshot 2025-10-17 231840.png
+wwwroot\uploads\2_Screenshot 2025-10-17 231840.png
+wwwroot\uploads\3_misc (5).png
+wwwroot\uploads\3_Screenshot 2025-10-17 231840.png
