@@ -11,10 +11,12 @@ namespace ContractSystem.Models
 
         [Required(ErrorMessage = "Name is required")]
         [StringLength(50)]
+        [RegularExpression(@"^[a-zA-Z\s]+$", ErrorMessage = "Name cannot contain numbers or special characters")]
         public string Name { get; set; }
 
         [Required(ErrorMessage = "Surname is required")]
         [StringLength(50)]
+        [RegularExpression(@"^[a-zA-Z\s]+$", ErrorMessage = "Surname cannot contain numbers or special characters")]
         public string Surname { get; set; }
 
         [Required(ErrorMessage = "Hourly rate is required")]
@@ -26,6 +28,7 @@ namespace ContractSystem.Models
 
         [Required(ErrorMessage = "Claim name is required")]
         [StringLength(100)]
+        [RegularExpression(@"^[a-zA-Z\s]+$", ErrorMessage = "Claim name cannot contain numbers or special characters")]
         public string ClaimName { get; set; }
 
         //upload files

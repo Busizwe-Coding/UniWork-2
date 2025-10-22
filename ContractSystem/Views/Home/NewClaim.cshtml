@@ -20,25 +20,52 @@
     <input class="form-control" type="number" placeholder="0" asp-for="LecturerID" />
 
     <label class="mt-4">Name</label>
-    <input class="form-control" type="text" placeholder="Add name" asp-for="Name" />
+    <input class="form-control" type="text" placeholder="Add name" asp-for="Name" pattern="[A-Za-z\s]+" title="Name cannot contain numbers or special characters" />
 
     <label class="mt-4">Surname</label>
-    <input class="form-control" type="text" placeholder="Add surname" asp-for="Surname" />
+    <input class="form-control" type="text" placeholder="Add surname" asp-for="Surname" pattern="[A-Za-z\s]+" title="Name cannot contain numbers or special characters" />
 
     <label class="mt-4">HourlyRate</label>
-    <input class="form-control" type="number" placeholder="0" asp-for="HourlyRate" step="0.01"/>
+    <input class="form-control" type="number" placeholder="0" asp-for="HourlyRate" step="0.01" />
 
     <label class="mt-4">HoursWorked</label>
     <input class="form-control" type="number" placeholder="0" asp-for="HoursWorked" />
 
     <label class="mt-4">ClaimName</label>
-    <input class="form-control" type="text" placeholder="Claim" asp-for="ClaimName" />
+    <input class="form-control" type="text" placeholder="Claim" asp-for="ClaimName" pattern="[A-Za-z\s]+" title="Name cannot contain numbers or special characters" />
 
     <label class="mt-4">AttachFile</label>
     <input class="form-control" type="file" asp-for="ClaimFile" accept=".pdf,.doc,.docx,.jpg,.png,.xlsx" />
 
     <button class="btn btn-primary mt-4" type="submit">Submit</button>
 </form>
+
+<script>
+    function validateForm() {
+        const regex = /^[A-Za-z\s]+$/;
+
+        const name = document.querySelector('[asp-for="Name"]').value;
+        const surname = document.querySelector('[asp-for="Surname"]').value;
+        const claim = document.querySelector('[asp-for="ClaimName"]').value;
+
+        if (!regex.test(name)) {
+            alert("Name cannot contain numbers or special characters.");
+            return false;
+        }
+
+        if (!regex.test(surname)) {
+            alert("Surname cannot contain numbers or special characters.");
+            return false;
+        }
+
+        if (!regex.test(claim)) {
+            alert("Claim name cannot contain numbers or special characters.");
+            return false;
+        }
+
+        return true;
+    }
+</script>
 
 @section Scripts {
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
