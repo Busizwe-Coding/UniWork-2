@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "by6RCkiAUzEK3Aq4gkNuFXA+oDPjwR2EdnIX/SKWv18=",
+  "Hash": "USwWmsPYVANF9ARxyrPuIm+39+A2JD0rdkMk6LrMgrI=",
   "Source": "ContractSystem",
   "BasePath": "_content/ContractSystem",
   "Mode": "Default",
@@ -1445,6 +1445,27 @@
       "OriginalItemSpec": "wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png"
     },
     {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-22 174818.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/1_Screenshot 2025-10-22 174818#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7c9ibo7kp1",
+      "Integrity": "OUXGM/Fllum+y1IbeHRVnXFFcfDzSocSvjhzvdNusPw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1_Screenshot 2025-10-22 174818.png"
+    },
+    {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png",
       "SourceId": "ContractSystem",
       "SourceType": "Discovered",
@@ -1464,6 +1485,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-22 174803.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/2_Screenshot 2025-10-22 174803#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lkck7l5plw",
+      "Integrity": "WxhK55mbDjaoHx6UITsa7i/eB0VHVvUP2YPfXwwUt3M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2_Screenshot 2025-10-22 174803.png"
     },
     {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_misc (5).png",
@@ -1532,7 +1574,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 04 Sep 2025 21:16:43 GMT"
+          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1569,7 +1611,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 04 Sep 2025 21:16:43 GMT"
+          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1606,7 +1648,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 04 Sep 2025 21:16:43 GMT"
+          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1651,7 +1693,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 04 Sep 2025 21:16:43 GMT"
+          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7026,7 +7068,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 20 Oct 2025 00:22:48 GMT"
+          "Value": "Mon, 20 Oct 2025 00:30:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7071,7 +7113,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 20 Oct 2025 00:22:48 GMT"
+          "Value": "Mon, 20 Oct 2025 00:30:52 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7082,6 +7124,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_Screenshot 2025-10-22 174818.7c9ibo7kp1.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-22 174818.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "38664"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OUXGM/Fllum+y1IbeHRVnXFFcfDzSocSvjhzvdNusPw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 19:46:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7c9ibo7kp1"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1_Screenshot 2025-10-22 174818.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OUXGM/Fllum+y1IbeHRVnXFFcfDzSocSvjhzvdNusPw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_Screenshot 2025-10-22 174818.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-22 174818.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "38664"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OUXGM/Fllum+y1IbeHRVnXFFcfDzSocSvjhzvdNusPw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 19:46:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OUXGM/Fllum+y1IbeHRVnXFFcfDzSocSvjhzvdNusPw="
         }
       ]
     },
@@ -7108,7 +7232,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 20 Oct 2025 00:16:52 GMT"
+          "Value": "Mon, 20 Oct 2025 00:31:11 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7153,7 +7277,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 20 Oct 2025 00:16:52 GMT"
+          "Value": "Mon, 20 Oct 2025 00:31:11 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7164,6 +7288,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-fcfXsVfqO8GkYT+GP3HGCzWBcOvsHalwXh3rICeI9T0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_Screenshot 2025-10-22 174803.lkck7l5plw.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-22 174803.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WxhK55mbDjaoHx6UITsa7i/eB0VHVvUP2YPfXwwUt3M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 19:46:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lkck7l5plw"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2_Screenshot 2025-10-22 174803.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WxhK55mbDjaoHx6UITsa7i/eB0VHVvUP2YPfXwwUt3M="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_Screenshot 2025-10-22 174803.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-22 174803.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WxhK55mbDjaoHx6UITsa7i/eB0VHVvUP2YPfXwwUt3M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 19:46:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WxhK55mbDjaoHx6UITsa7i/eB0VHVvUP2YPfXwwUt3M="
         }
       ]
     },
@@ -7272,7 +7478,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 20 Oct 2025 00:17:11 GMT"
+          "Value": "Mon, 20 Oct 2025 00:31:32 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7317,7 +7523,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 20 Oct 2025 00:17:11 GMT"
+          "Value": "Mon, 20 Oct 2025 00:31:32 GMT"
         },
         {
           "Name": "Cache-Control",
