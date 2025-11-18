@@ -55,6 +55,7 @@
                 <th>Surname</th>
                 <th>Hourly Rate</th>
                 <th>Hours Worked</th>
+                <th>Total Amount</th>
                 <th>Claim Name</th>
                 <th>Files</th>
                 <th>Actions</th>
@@ -69,6 +70,7 @@
                     <td>@claim.Surname</td>
                     <td>@claim.HourlyRate.ToString("C")</td>
                     <td>@claim.HoursWorked</td>
+                    <td>@((claim.HoursWorked * claim.HourlyRate).ToString("C"))</td>
                     <td>@claim.ClaimName</td>
                      
                     <td class="file-column">

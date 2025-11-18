@@ -14,7 +14,7 @@
     <h3>Create/Add new monthly claim.</h3>
 
 </div>
-<form asp-action="NewClaimForm" asp-controller="Home" method="post" enctype="multipart/form-data">
+<form id="claimForm" asp-action="NewClaimForm" asp-controller="Home" method="post" enctype="multipart/form-data" onsubmit="return validateForm()">
 
     <label>ID</label>
     <input class="form-control" type="number" placeholder="0" asp-for="LecturerID" />
@@ -25,17 +25,25 @@
     <label class="mt-4">Surname</label>
     <input class="form-control" type="text" placeholder="Add surname" asp-for="Surname" pattern="[A-Za-z\s]+" title="Name cannot contain numbers or special characters" />
 
-    <label class="mt-4">HourlyRate</label>
-    <input class="form-control" type="number" placeholder="0" asp-for="HourlyRate" step="0.01" />
+    <label class="mt-4">Hourly Rate</label>
+    <input class="form-control" type="number" placeholder="0" asp-for="HourlyRate" step="0.01" id="hourlyRate" min="50" max="75" />
+    <small class="text-dark mt-1 d-block">Hourly rate must be between R50 and R75</small>
 
-    <label class="mt-4">HoursWorked</label>
-    <input class="form-control" type="number" placeholder="0" asp-for="HoursWorked" />
+    <label class="mt-4">Hours Worked</label>
+    <input class="form-control" type="number" placeholder="0" asp-for="HoursWorked" id="hoursWorked" min="20" max="100" />
+    <small class="text-dark mt-1 d-block">Hours must be between 20 and 100</small>
 
     <label class="mt-4">ClaimName</label>
     <input class="form-control" type="text" placeholder="Claim" asp-for="ClaimName" pattern="[A-Za-z\s]+" title="Name cannot contain numbers or special characters" />
 
     <label class="mt-4">AttachFile</label>
     <input class="form-control" type="file" asp-for="ClaimFile" accept=".pdf,.doc,.docx,.jpg,.png,.xlsx" />
+
+    <div class="form-group mt-4">
+        <label>Total Amount:</label>
+        <span id="totalAmount" class="form-control-plaintext fw-bold">R 0.00</span>
+    </div>
+
 
     <button class="btn btn-primary mt-4" type="submit">Submit</button>
 </form>
