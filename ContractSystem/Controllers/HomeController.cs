@@ -48,6 +48,13 @@ namespace ContractSystem.Controllers
         }
         public IActionResult NewClaimForm(Claims model)
         {
+            if (!ModelState.IsValid)
+            {
+                return View("NewClaim", model);
+            }
+
+            // AUTO-CALCULATION: Add total amount calculation
+            model.TotalAmount = model.HoursWorked * model.HourlyRate;
             // Add files to DB
             if (model.ClaimFile != null && model.ClaimFile.Length > 0)
             {

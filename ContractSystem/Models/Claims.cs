@@ -33,10 +33,10 @@ namespace ContractSystem.Models
         [Display(Name = "Hours Worked")]
         public decimal HoursWorked { get; set; }
 
-        // Auto-calculated property
+        // Auto-calculation
         [Display(Name = "Total Amount")]
         [DataType(DataType.Currency)]
-        public decimal TotalAmount => HoursWorked * HourlyRate;
+        public decimal TotalAmount { get; set; }
 
         [Required(ErrorMessage = "Claim name is required")]
         [StringLength(100)]

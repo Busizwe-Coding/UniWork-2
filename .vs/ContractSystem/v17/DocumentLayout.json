@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\me\\source\\repos\\ContractSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\views\\home\\newclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\views\\home\\newclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -18,17 +22,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "ContractSystem\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Controllers\\HomeController.cs",
               "RelativeToolTip": "ContractSystem\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAUwHwAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDgAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T22:53:40.382Z",
               "IsPinned": true,
@@ -36,13 +40,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "NewClaim.cshtml",
+              "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Views\\Home\\NewClaim.cshtml",
+              "RelativeDocumentMoniker": "ContractSystem\\Views\\Home\\NewClaim.cshtml",
+              "ToolTip": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Views\\Home\\NewClaim.cshtml",
+              "RelativeToolTip": "ContractSystem\\Views\\Home\\NewClaim.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAEsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T20:02:11.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Claims.cs",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Models\\Claims.cs",
               "RelativeDocumentMoniker": "ContractSystem\\Models\\Claims.cs",
               "ToolTip": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Models\\Claims.cs",
               "RelativeToolTip": "ContractSystem\\Models\\Claims.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAiwB8AAABPAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAA5wCYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-18T19:42:14.502Z",
               "EditorCaption": ""
