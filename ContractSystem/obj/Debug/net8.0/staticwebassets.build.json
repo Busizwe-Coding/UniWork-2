@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "USwWmsPYVANF9ARxyrPuIm+39+A2JD0rdkMk6LrMgrI=",
+  "Hash": "H5Xl7vyCUeeM1M/Ip3z/HgmYMo2dPyQPGoSKrdttw10=",
   "Source": "ContractSystem",
   "BasePath": "_content/ContractSystem",
   "Mode": "Default",
@@ -1424,6 +1424,27 @@
       "OriginalItemSpec": "wwwroot\\uploads\\0_Screenshot 2025-10-17 231840.png"
     },
     {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Fix Database.pdf",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/1_Fix Database#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vt23ov0na9",
+      "Integrity": "E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1_Fix Database.pdf"
+    },
+    {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png",
       "SourceId": "ContractSystem",
       "SourceType": "Discovered",
@@ -1466,6 +1487,48 @@
       "OriginalItemSpec": "wwwroot\\uploads\\1_Screenshot 2025-10-22 174818.png"
     },
     {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-27 031306.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/1_Screenshot 2025-10-27 031306#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "k6xsgiscb8",
+      "Integrity": "/O4p6oC2RLFowFFc5jrcsl9widG9KjU7w7cJz+TzXwM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1_Screenshot 2025-10-27 031306.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Build and document database.pdf",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/2_Build and document database#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9wmi8njq23",
+      "Integrity": "l0fSzW9h6NSerowfokuNzduuvInBPGC4QRHXIEwtmVY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2_Build and document database.pdf"
+    },
+    {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png",
       "SourceId": "ContractSystem",
       "SourceType": "Discovered",
@@ -1506,6 +1569,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\2_Screenshot 2025-10-22 174803.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_Fix Database.pdf",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/3_Fix Database#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vt23ov0na9",
+      "Integrity": "E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\3_Fix Database.pdf"
     },
     {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_misc (5).png",
@@ -1574,7 +1658,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
+          "Value": "Tue, 18 Nov 2025 19:28:16 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1611,7 +1695,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
+          "Value": "Tue, 18 Nov 2025 19:28:16 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1648,7 +1732,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
+          "Value": "Tue, 18 Nov 2025 19:28:16 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1693,7 +1777,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 22 Oct 2025 19:41:09 GMT"
+          "Value": "Tue, 18 Nov 2025 19:28:16 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -7046,6 +7130,88 @@
       ]
     },
     {
+      "Route": "uploads/1_Fix Database.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Fix Database.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18184"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 31 Oct 2025 11:32:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_Fix Database.vt23ov0na9.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Fix Database.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18184"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 31 Oct 2025 11:32:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vt23ov0na9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1_Fix Database.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc="
+        }
+      ]
+    },
+    {
       "Route": "uploads/1_Screenshot 2025-10-17 231840.3kn5mjbmjh.png",
       "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png",
       "Selectors": [],
@@ -7210,6 +7376,170 @@
       ]
     },
     {
+      "Route": "uploads/1_Screenshot 2025-10-27 031306.k6xsgiscb8.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-27 031306.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "114621"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/O4p6oC2RLFowFFc5jrcsl9widG9KjU7w7cJz+TzXwM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 27 Oct 2025 12:48:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k6xsgiscb8"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1_Screenshot 2025-10-27 031306.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/O4p6oC2RLFowFFc5jrcsl9widG9KjU7w7cJz+TzXwM="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_Screenshot 2025-10-27 031306.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-27 031306.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "114621"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/O4p6oC2RLFowFFc5jrcsl9widG9KjU7w7cJz+TzXwM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 27 Oct 2025 12:48:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/O4p6oC2RLFowFFc5jrcsl9widG9KjU7w7cJz+TzXwM="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_Build and document database.9wmi8njq23.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Build and document database.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "27934"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l0fSzW9h6NSerowfokuNzduuvInBPGC4QRHXIEwtmVY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 31 Oct 2025 11:33:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9wmi8njq23"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2_Build and document database.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-l0fSzW9h6NSerowfokuNzduuvInBPGC4QRHXIEwtmVY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2_Build and document database.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Build and document database.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "27934"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l0fSzW9h6NSerowfokuNzduuvInBPGC4QRHXIEwtmVY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 31 Oct 2025 11:33:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-l0fSzW9h6NSerowfokuNzduuvInBPGC4QRHXIEwtmVY="
+        }
+      ]
+    },
+    {
       "Route": "uploads/2_Screenshot 2025-10-17 231840.3kn5mjbmjh.png",
       "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\2_Screenshot 2025-10-17 231840.png",
       "Selectors": [],
@@ -7370,6 +7700,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-WxhK55mbDjaoHx6UITsa7i/eB0VHVvUP2YPfXwwUt3M="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3_Fix Database.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_Fix Database.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18184"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 31 Oct 2025 11:33:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3_Fix Database.vt23ov0na9.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\3_Fix Database.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18184"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 31 Oct 2025 11:33:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vt23ov0na9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/3_Fix Database.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc="
         }
       ]
     },
