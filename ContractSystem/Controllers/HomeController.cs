@@ -118,6 +118,11 @@ namespace ContractSystem.Controllers
             return View(claims);
         }
 
+        public IActionResult Invoices_Dashboard()
+        {
+            return View();
+        }
+
         public IActionResult Privacy()
         {
             return View();

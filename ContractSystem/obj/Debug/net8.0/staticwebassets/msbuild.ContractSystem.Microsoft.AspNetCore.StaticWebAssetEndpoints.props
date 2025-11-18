@@ -48,6 +48,18 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-8IHJjuAqhAQyni\u002BtgSyEjWaqHbrTT8FHKvOvpkAG7Gw="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"6436"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u00228IHJjuAqhAQyni\u002BtgSyEjWaqHbrTT8FHKvOvpkAG7Gw=\u0022"},{"Name":"Last-Modified","Value":"Tue, 09 Sep 2025 02:29:58 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ContractSystem/images/tick.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\tick.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"18808"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Nov 2025 20:52:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ContractSystem/images/tick.wmglbcf83n.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\tick.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"wmglbcf83n"},{"Name":"integrity","Value":"sha256-iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0="},{"Name":"label","Value":"_content/ContractSystem/images/tick.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"18808"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Nov 2025 20:52:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/ContractSystem/images/tie.accc1stsm3.png">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\tie.png'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>

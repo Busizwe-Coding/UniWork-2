@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "H5Xl7vyCUeeM1M/Ip3z/HgmYMo2dPyQPGoSKrdttw10=",
+  "Hash": "GBxG8P2qDUSoVc2My+Q145y2HCUzl9KLp2PdcRpEJ/c=",
   "Source": "ContractSystem",
   "BasePath": "_content/ContractSystem",
   "Mode": "Default",
@@ -120,6 +120,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\paper.png"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tick.png",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "images/tick#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wmglbcf83n",
+      "Integrity": "iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\tick.png"
     },
     {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tie.png",
@@ -2042,6 +2063,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-8IHJjuAqhAQyni+tgSyEjWaqHbrTT8FHKvOvpkAG7Gw="
+        }
+      ]
+    },
+    {
+      "Route": "images/tick.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tick.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18808"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 20:52:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0="
+        }
+      ]
+    },
+    {
+      "Route": "images/tick.wmglbcf83n.png",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\images\\tick.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18808"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 20:52:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wmglbcf83n"
+        },
+        {
+          "Name": "label",
+          "Value": "images/tick.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iC00xJwjreGyqNBySyJ5GvlyJE0s2J22VyvGYUSymc0="
         }
       ]
     },

@@ -1,6 +1,7 @@
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\images\paper.png
+wwwroot\images\tick.png
 wwwroot\images\tie.png
 wwwroot\images\user.png
 wwwroot\images\user2.png
