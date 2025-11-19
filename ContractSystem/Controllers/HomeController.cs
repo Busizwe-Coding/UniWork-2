@@ -46,6 +46,9 @@ namespace ContractSystem.Controllers
 
             return RedirectToAction("Lecturer_Dashboard");
         }
+
+        [HttpPost] 
+        [ValidateAntiForgeryToken]
         public IActionResult NewClaimForm(Claims model)
         {
             if (!ModelState.IsValid)
@@ -53,8 +56,11 @@ namespace ContractSystem.Controllers
                 return View("NewClaim", model);
             }
 
-            // AUTO-CALCULATION: Add total amount calculation
             model.TotalAmount = model.HoursWorked * model.HourlyRate;
+
+            model.Status = "Pending";
+            model.SubmissionDate = DateTime.Now;
+
             // Add files to DB
             if (model.ClaimFile != null && model.ClaimFile.Length > 0)
             {
@@ -69,14 +75,14 @@ namespace ContractSystem.Controllers
                 {
                     model.ClaimFile.CopyTo(stream);
                 }
-                 
+
                 model.AttachFile = $"uploads/{uniqueFileName}";
             }
             //Create a record
             _dbContext.Claims.Add(model);
             _dbContext.SaveChanges();
 
-            return RedirectToAction("Lecturer_Dashboard");  
+            return RedirectToAction("Lecturer_Dashboard");
         }
 
         public IActionResult ManageClaim(int id)
@@ -128,21 +134,11 @@ namespace ContractSystem.Controllers
 
         public IActionResult GenerateInvoiceReport()
         {
-            var invoiceData = _dbContext.Claims
+            var approvedClaims = _dbContext.Claims
                 .Where(c => c.Status == "Approved")
-                .Select(c => new
-                {
-                    LecturerID = c.LecturerID,
-                    FullName = c.Name + " " + c.Surname,
-                    HoursWorked = c.HoursWorked,
-                    HourlyRate = c.HourlyRate,
-                    TotalAmount = c.HoursWorked * c.HourlyRate,
-                    ClaimName = c.ClaimName,
-                    SubmissionDate = c.SubmissionDate
-                })
                 .ToList();
 
-            return View("InvoiceReport", invoiceData);
+            return View("InvoiceReport", approvedClaims);
         }
 
         public IActionResult DownloadInvoicesPDF()
@@ -153,6 +149,35 @@ namespace ContractSystem.Controllers
 
             // Simple PDF generation using built-in features
             return View("InvoicePDF", approvedClaims);
+        }
+         
+        [HttpGet]
+        public IActionResult EditContact(int id)
+        {
+            var claim = _dbContext.Claims.FirstOrDefault(c => c.LecturerID == id);
+            if (claim == null)
+                return NotFound();
+
+            return View(claim);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult EditContact(Claims model)
+        {
+            if (ModelState.IsValid)
+            {
+                var claim = _dbContext.Claims.FirstOrDefault(c => c.LecturerID == model.LecturerID);
+                if (claim != null)
+                {
+                    claim.Email = model.Email;
+                    claim.Phone = model.Phone;
+                    _dbContext.SaveChanges();
+                    TempData["SuccessMessage"] = "Contact details updated successfully!";
+                    return RedirectToAction("Invoices_Dashboard");
+                }
+            }
+            return View(model);
         }
 
         public IActionResult Privacy()

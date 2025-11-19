@@ -44,6 +44,14 @@ namespace ContractSystem.Models
         [Display(Name = "Claim Name")]
         public string ClaimName { get; set; }
 
+        [EmailAddress]
+        [StringLength(100)]
+        public string? Email { get; set; }
+
+        [Phone]
+        [StringLength(20)]
+        public string? Phone { get; set; }
+
         // Upload files
         [NotMapped]
         [MaxFileSize(10 * 1024 * 1024)]

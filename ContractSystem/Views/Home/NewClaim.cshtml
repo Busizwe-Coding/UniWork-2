@@ -14,7 +14,8 @@
     <h3>Create/Add new monthly claim.</h3>
 
 </div>
-<form id="claimForm" asp-action="NewClaimForm" asp-controller="Home" method="post" enctype="multipart/form-data" onsubmit="return validateForm()">
+<form asp-action="NewClaimForm" asp-controller="Home" method="post" enctype="multipart/form-data">
+    @Html.AntiForgeryToken()
 
     <label>ID</label>
     <input class="form-control" type="number" placeholder="0" asp-for="LecturerID" />
@@ -43,7 +44,6 @@
         <label>Total Amount:</label>
         <span id="totalAmount" class="form-control-plaintext fw-bold">R 0.00</span>
     </div>
-
 
     <button class="btn btn-primary mt-4" type="submit">Submit</button>
 </form>

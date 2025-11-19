@@ -72,6 +72,8 @@
                             <th>Total Amount</th>
                             <th>Claim Name</th>
                             <th>Submission Date</th>
+                            <th>Contact Details</th>
+                            <th>Actions</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -85,6 +87,28 @@
                                 <td>R @((claim.HoursWorked * claim.HourlyRate).ToString("F2"))</td>
                                 <td>@claim.ClaimName</td>
                                 <td>@claim.SubmissionDate.ToString("dd/MM/yyyy")</td>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(claim.Email) || !string.IsNullOrEmpty(claim.Phone))
+                                    {
+                                        <div>
+                                            @if (!string.IsNullOrEmpty(claim.Email))
+                                            {
+                                                <div><small>@claim.Email</small></div>
+                                            }
+                                            @if (!string.IsNullOrEmpty(claim.Phone))
+                                            {
+                                                <div><small>@claim.Phone</small></div>
+                                            }
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">No contact details</span>
+                                    }
+                                </td>
+                                <td>
+                                    <a asp-action="EditContact" asp-route-id="@claim.LecturerID" class="btn btn-sm btn-invoice">Edit</a>
+                                </td>
                             </tr>
                         }
                     </tbody>

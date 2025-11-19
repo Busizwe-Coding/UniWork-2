@@ -1,0 +1,42 @@
+﻿@model ContractSystem.Models.Claims
+@{
+    ViewData["Title"] = "Edit Contact Details";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h4>Edit Contact Details</h4>
+                </div>
+                <div class="card-body">
+                    <form asp-action="EditContact" method="post">
+                        <input type="hidden" asp-for="LecturerID" />
+
+                        <div class="mb-3">
+                            <label class="form-label">Lecturer: <strong>@Model.Name @Model.Surname</strong></label>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label">Email</label>
+                            <input asp-for="Email" class="form-control" type="email" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Phone" class="form-label">Phone Number</label>
+                            <input asp-for="Phone" class="form-control" type="tel" />
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-invoice">Save Changes</button>
+                            <a asp-action="Invoices_Dashboard" class="btn btn-secondary">Cancel</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
