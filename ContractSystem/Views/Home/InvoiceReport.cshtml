@@ -1,0 +1,48 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Invoice Report";
+}
+
+<style>
+    .table th, .table td {
+        border: 1px solid black;
+    }
+
+    .table th {
+        background-color: white;
+        color: black;
+    }
+</style>
+
+<div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Invoice Report</h2>
+        <button onclick="window.print()" class="btn btn-invoice">Print Report</button>
+    </div>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Lecturer ID</th>
+                <th>Full Name</th>
+                <th>Hours</th>
+                <th>Rate (R)</th>
+                <th>Total Amount (R)</th>
+                <th>Claim</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.LecturerID</td>
+                    <td>@item.FullName</td>
+                    <td>@item.HoursWorked</td>
+                    <td>@item.HourlyRate.ToString("F2")</td>
+                    <td>@item.TotalAmount.ToString("F2")</td>
+                    <td>@item.ClaimName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
