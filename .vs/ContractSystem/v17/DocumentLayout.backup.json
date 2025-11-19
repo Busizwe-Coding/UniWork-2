@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\me\\source\\repos\\ContractSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\views\\home\\invoicepdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\views\\home\\invoicepdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,16 +15,16 @@
       "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\models\\editcontactviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\views\\home\\invoicereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\views\\home\\invoicereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\models\\claims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\models\\claims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\views\\home\\editcontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\views\\home\\editcontact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\models\\claims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\models\\claims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|c:\\users\\me\\source\\repos\\contractsystem\\contractsystem\\views\\home\\invoicereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EA18E61-3F2A-4B4A-875B-9128DF7FD16B}|ContractSystem\\ContractSystem.csproj|solutionrelative:contractsystem\\views\\home\\invoicereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,17 +34,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "ContractSystem\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Controllers\\HomeController.cs",
               "RelativeToolTip": "ContractSystem\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAcwKQAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAIA+wE8AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T22:53:40.382Z",
               "IsPinned": true,
@@ -48,7 +52,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "InvoicePDF.cshtml",
+              "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Views\\Home\\InvoicePDF.cshtml",
+              "RelativeDocumentMoniker": "ContractSystem\\Views\\Home\\InvoicePDF.cshtml",
+              "ToolTip": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Views\\Home\\InvoicePDF.cshtml",
+              "RelativeToolTip": "ContractSystem\\Views\\Home\\InvoicePDF.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T20:16:07.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "EditContactViewModel.cs",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Models\\EditContactViewModel.cs",
               "RelativeDocumentMoniker": "ContractSystem\\Models\\EditContactViewModel.cs",
@@ -56,25 +73,23 @@
               "RelativeToolTip": "ContractSystem\\Models\\EditContactViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-19T19:34:15.372Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:34:15.372Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Claims.cs",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Models\\Claims.cs",
               "RelativeDocumentMoniker": "ContractSystem\\Models\\Claims.cs",
               "ToolTip": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Models\\Claims.cs",
               "RelativeToolTip": "ContractSystem\\Models\\Claims.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBYAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-19T19:11:26.2Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:11:26.2Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "EditContact.cshtml",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Views\\Home\\EditContact.cshtml",
               "RelativeDocumentMoniker": "ContractSystem\\Views\\Home\\EditContact.cshtml",
@@ -82,12 +97,11 @@
               "RelativeToolTip": "ContractSystem\\Views\\Home\\EditContact.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-19T19:10:51.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:10:51.474Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "InvoiceReport.cshtml",
               "DocumentMoniker": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\Views\\Home\\InvoiceReport.cshtml",
               "RelativeDocumentMoniker": "ContractSystem\\Views\\Home\\InvoiceReport.cshtml",
@@ -95,8 +109,7 @@
               "RelativeToolTip": "ContractSystem\\Views\\Home\\InvoiceReport.cshtml",
               "ViewState": "AgIAAEIAAAAAAAAAAAAAACoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-19T18:29:07.524Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:29:07.524Z"
             }
           ]
         }

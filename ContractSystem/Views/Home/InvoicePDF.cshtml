@@ -1,0 +1,61 @@
+﻿@model List<ContractSystem.Models.Claims>
+@{
+    ViewData["Title"] = "Invoice PDF";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .invoice { margin-bottom: 40px; }
+        .header { margin-bottom: 30px; }
+        .table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .table th, .table td { border: 1px solid #000; padding: 8px; text-align: left; }
+        .table th { background-color: #f2f2f2; }
+        .page-break { page-break-after: always; }
+    </style>
+</head>
+<body>
+    <h1>INVOICE REPORT</h1>
+
+    @foreach (var item in Model)
+    {
+        <div class="invoice">
+            <div class="header">
+                <strong>ISSUED TO:</strong><br />
+                @item.Name @item.Surname<br />
+                <strong>DATE:</strong> @DateTime.Now.ToString("MM.dd.yyyy")<br />
+                <strong>PHONE:</strong> @(item.Phone ?? "Not provided")<br />
+                <strong>EMAIL:</strong> @(item.Email ?? "Not provided")
+            </div>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>DESCRIPTION</th>
+                        <th>HOURS WORKED</th>
+                        <th>HOURLY RATE</th>
+                        <th>TOTAL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@item.ClaimName</td>
+                        <td>@item.HoursWorked</td>
+                        <td>R @item.HourlyRate.ToString("F2")</td>
+                        <td>R @((item.HoursWorked * item.HourlyRate).ToString("F2"))</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        @if (item != Model.Last())
+        {
+            <div class="page-break"></div>
+        }
+    }
+</body>
+</html>
