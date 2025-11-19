@@ -5825,6 +5825,88 @@
       ]
     },
     {
+      "Route": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "AssetFile": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1786110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 19 Nov 2025 08:18:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.ucdcai8p7f.pdf",
+      "AssetFile": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1786110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 19 Nov 2025 08:18:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ucdcai8p7f"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf"
+        }
+      ]
+    },
+    {
       "Route": "uploads/2_Build and document database.9wmi8njq23.pdf",
       "AssetFile": "uploads/2_Build and document database.pdf",
       "Selectors": [],

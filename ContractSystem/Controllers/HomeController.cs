@@ -120,7 +120,39 @@ namespace ContractSystem.Controllers
 
         public IActionResult Invoices_Dashboard()
         {
-            return View();
+            var approvedClaims = _dbContext.Claims
+                .Where(c => c.Status == "Approved")
+                .ToList();
+            return View(approvedClaims);
+        }
+
+        public IActionResult GenerateInvoiceReport()
+        {
+            var invoiceData = _dbContext.Claims
+                .Where(c => c.Status == "Approved")
+                .Select(c => new
+                {
+                    LecturerID = c.LecturerID,
+                    FullName = c.Name + " " + c.Surname,
+                    HoursWorked = c.HoursWorked,
+                    HourlyRate = c.HourlyRate,
+                    TotalAmount = c.HoursWorked * c.HourlyRate,
+                    ClaimName = c.ClaimName,
+                    SubmissionDate = c.SubmissionDate
+                })
+                .ToList();
+
+            return View("InvoiceReport", invoiceData);
+        }
+
+        public IActionResult DownloadInvoicesPDF()
+        {
+            var approvedClaims = _dbContext.Claims
+                .Where(c => c.Status == "Approved")
+                .ToList();
+
+            // Simple PDF generation using built-in features
+            return View("InvoicePDF", approvedClaims);
         }
 
         public IActionResult Privacy()

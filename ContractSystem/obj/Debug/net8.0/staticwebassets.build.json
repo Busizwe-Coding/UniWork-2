@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "GBxG8P2qDUSoVc2My+Q145y2HCUzl9KLp2PdcRpEJ/c=",
+  "Hash": "7jX9NZtBO0T7oB2MqKGrbLhYCNherO1iR/Huy16R2D0=",
   "Source": "ContractSystem",
   "BasePath": "_content/ContractSystem",
   "Mode": "Default",
@@ -1464,6 +1464,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\1_Fix Database.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "SourceId": "ContractSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\",
+      "BasePath": "_content/ContractSystem",
+      "RelativePath": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ucdcai8p7f",
+      "Integrity": "nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf"
     },
     {
       "Identity": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_Screenshot 2025-10-17 231840.png",
@@ -7311,6 +7332,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-E+W4ySJHgmwwpxh6IoSDb4EKjaEDm3WseCR8pqBGgmc="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1786110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 19 Nov 2025 08:18:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.ucdcai8p7f.pdf",
+      "AssetFile": "C:\\Users\\me\\source\\repos\\ContractSystem\\ContractSystem\\wwwroot\\uploads\\1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1786110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 19 Nov 2025 08:18:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ucdcai8p7f"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/1_mmaja,+3219-Article+Text-6364-1-2-20190816.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nmDY8/eGqGR1kTWJM0M18lTZVPDOppJEBi6XEgKMyOY="
         }
       ]
     },

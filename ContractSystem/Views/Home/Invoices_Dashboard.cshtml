@@ -1,3 +1,101 @@
 ﻿@{
-	ViewData["Title"] = "Invoices";
+    ViewData["Title"] = "Invoices";
 }
+@model List<ContractSystem.Models.Claims>
+
+<style>
+    body {
+        background-color: #A2A1B8;
+    }
+    .invoice-header {
+        background-color: #596178;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+
+    .btn-invoice{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+    }
+
+    .btn-invoice:hover {
+        background-color: #596178;
+        color: white;
+        border: 1px solid black;
+    }
+</style>
+
+<div class="container">
+    <div class="invoice-header text-center">
+        <h2>Invoice Management</h2>
+        <p>Manage invoices for approved claims</p>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Actions</h5>
+                    <a href="@Url.Action("GenerateInvoiceReport")" class="btn btn-invoice mb-2">Generate Invoice Report</a>
+                    <a href="@Url.Action("DownloadInvoicesPDF")" class="btn btn-invoice mb-2">Download PDF Invoices</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Accumulated Invoices</h5>
+                    <p>Approved Claims: <strong>@Model.Count</strong></p>
+                    <p>Total Amount: <strong>R @Model.Sum(c => c.HoursWorked * c.HourlyRate).ToString("F2")</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h4>Claims Ready for Invoicing</h4>
+        </div>
+        <div class="card-body">
+            @if (Model.Any())
+            {
+                <table class="table table-bordered table-striped">
+                    <thead>
+                        <tr>
+                            <th>Lecturer ID</th>
+                            <th>Name</th>
+                            <th>Hours</th>
+                            <th>Rate</th>
+                            <th>Total Amount</th>
+                            <th>Claim Name</th>
+                            <th>Submission Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var claim in Model)
+                        {
+                            <tr>
+                                <td>@claim.LecturerID</td>
+                                <td>@claim.Name @claim.Surname</td>
+                                <td>@claim.HoursWorked</td>
+                                <td>R @claim.HourlyRate.ToString("F2")</td>
+                                <td>R @((claim.HoursWorked * claim.HourlyRate).ToString("F2"))</td>
+                                <td>@claim.ClaimName</td>
+                                <td>@claim.SubmissionDate.ToString("dd/MM/yyyy")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    No approved claims available for invoicing.
+                </div>
+            }
+        </div>
+    </div>
+</div>
