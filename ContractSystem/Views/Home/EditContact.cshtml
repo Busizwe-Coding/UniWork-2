@@ -1,4 +1,4 @@
-﻿@model ContractSystem.Models.Claims
+﻿@model ContractSystem.Models.EditContactViewModel
 @{
     ViewData["Title"] = "Edit Contact Details";
 }
@@ -12,11 +12,8 @@
                 </div>
                 <div class="card-body">
                     <form asp-action="EditContact" method="post">
+                        @Html.AntiForgeryToken()
                         <input type="hidden" asp-for="LecturerID" />
-
-                        <div class="mb-3">
-                            <label class="form-label">Lecturer: <strong>@Model.Name @Model.Surname</strong></label>
-                        </div>
 
                         <div class="mb-3">
                             <label asp-for="Email" class="form-label">Email</label>

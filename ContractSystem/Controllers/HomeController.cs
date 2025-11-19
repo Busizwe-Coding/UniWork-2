@@ -150,7 +150,7 @@ namespace ContractSystem.Controllers
             // Simple PDF generation using built-in features
             return View("InvoicePDF", approvedClaims);
         }
-         
+
         [HttpGet]
         public IActionResult EditContact(int id)
         {
@@ -158,12 +158,20 @@ namespace ContractSystem.Controllers
             if (claim == null)
                 return NotFound();
 
-            return View(claim);
+            var viewModel = new EditContactViewModel
+            {
+                LecturerID = claim.LecturerID,
+                Email = claim.Email,
+                Phone = claim.Phone
+            };
+
+            return View(viewModel);
         }
+
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public IActionResult EditContact(Claims model)
+        public IActionResult EditContact(EditContactViewModel model)
         {
             if (ModelState.IsValid)
             {
@@ -174,7 +182,7 @@ namespace ContractSystem.Controllers
                     claim.Phone = model.Phone;
                     _dbContext.SaveChanges();
                     TempData["SuccessMessage"] = "Contact details updated successfully!";
-                    return RedirectToAction("Invoices_Dashboard");
+                    return RedirectToAction("GenerateInvoiceReport");
                 }
             }
             return View(model);
